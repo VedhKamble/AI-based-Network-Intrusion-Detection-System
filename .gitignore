@@ -1,0 +1,4 @@
+#Environment varibles to be ignored
+.env
+#Virtual environment folder
+appenv/
